@@ -89,3 +89,7 @@ Task and report: `IGRA2-IZVJESTAJ.md`.
 - **The printable sheet** follows the round's games for the band and levels of the child chosen (band 11+ when none is chosen).
 - **The calendar's header** now has a quiet "Djeca" item, last in the navigation, in a green outline with a light tint, the size of the other items (`.views a.djeca` in `src/site/style.css`).
 - **Checks.** `?brzo=1` shortens the pause after a right answer for the automated checks (like `?danas=`). Every round × band × level is checked in `scripts/igra/verify-data.ts`; layout per browser `scripts/igra/layout.ts chromium|webkit`.
+
+### Link to SaintsHelp (December 2026)
+
+- **Footer.** "Pitajte svece" leads to https://www.saintshelp.com/hr/, the maintainer's site of quotations from old Catholic books, which in turn links here under its saying for the day. It stands in the footer (`src/site/index.html`, `.pitaj` in `src/site/style.css`) so that it comes after the Mass and never before it, and like the rest of the footer it is not printed. It is a plain link: nothing is loaded from that site.

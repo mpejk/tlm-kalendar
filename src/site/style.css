@@ -94,6 +94,7 @@ table.year tr.sun { background: color-mix(in srgb, var(--red) 6%, transparent); 
 .hits { list-style: none; padding: 0; columns: 22rem; } .hits li { padding: .15rem 0; break-inside: avoid; }
 .info { max-width: 42rem; margin: 0 auto; }
 .foot { border-top: 1px solid var(--rule); color: var(--muted); font-size: .9rem; text-align: center; padding: .8rem 1rem 2rem; }
+.pitaj { margin: .9rem 0 1.5rem; font-size: 1rem; } .pitaj a { display: inline-block; padding: .5rem .6rem .15rem; font-size: 1.3rem; color: var(--red); text-decoration-thickness: 1px; text-underline-offset: .2em; } .pitaj span { display: block; font-style: italic; }
 .c-text-r { color: var(--ink); }
 @media (max-width: 47.9rem) {
   body { font-size: 1.12rem; } h1 { font-size: 1.5rem; } .langsel { display: inline-flex; } .row { gap: 0 1rem; }
